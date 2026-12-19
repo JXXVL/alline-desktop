@@ -1,0 +1,24 @@
+{
+  "name": "alline-os-cloudflare",
+  "version": "4.2.0",
+  "description": "ALLINE Desktop Browser",
+  "main": "electron-main.js",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy:cf": "wrangler pages deploy public --project-name=alline-os",
+    "browser:start": "electron .",
+    "browser:win": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.alline.browser",
+    "productName": "ALLINE",
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "wrangler": "^3.78.0"
+  }
+}
